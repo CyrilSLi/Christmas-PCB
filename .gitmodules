@@ -22,3 +22,6 @@
 [submodule "day11"]
 	path = day11
 	url = https://github.com/CyrilSLi/haxmas-day11.git
+[submodule "day12"]
+	path = day12
+	url = https://github.com/CyrilSLi/haxmas-day12.git
